@@ -1,0 +1,11 @@
+ __ __  ____   ____  __ __    ___  ____    _____ ____  ___     ____  ___
+|  T  T|    \ l    j|  T  |  /  _]|    \  / ___/l    j|   \   /    T|   \
+|  |  ||  _  Y |  T |  |  | /  [_ |  D  )(   \_  |  T |    \ Y  o  ||    \
+|  |  ||  |  | |  | |  |  |Y    _]|    /  \__  T |  | |  D  Y|     ||  D  Y
+|  :  ||  |  | |  | l  :  !|   [_ |    \  /  \ | |  | |     ||  _  ||     |
+l     ||  |  | j  l  \   / |     T|  .  Y \    | j  l |     ||  |  ||     |
+ \__,_jl__j__j|____j  \_/  l_____jl__j\_j  \___j|____jl_____jl__j__jl_____j
+
+APP: ${spring.application.name}
+SPRING BOOT: ${spring-boot.version}
+JAVA: ${java.version}
